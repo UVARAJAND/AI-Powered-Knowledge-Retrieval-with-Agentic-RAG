@@ -1,7 +1,5 @@
-## "NYD HACKATHON - AI-Powered Knowledge Retrieval with Agentic RAG"
+## AI-Powered Knowledge Retrieval with Agentic RAG
 
-
-#### Solution by **CODE BLENDERS**
 
 ## Overview
 - This is a solution to the [The NYD Hackathon](https://unstop.com/hackathons/the-nyd-hackathon-2025-the-yoga-vivek-group-1281825). 
