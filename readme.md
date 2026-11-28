@@ -2,7 +2,6 @@
 
 
 ## Overview
-- This is a solution to the [The NYD Hackathon](https://unstop.com/hackathons/the-nyd-hackathon-2025-the-yoga-vivek-group-1281825). 
 
 - This repository provides a comprehensive overview of our project developed for the NYD Hackathon, showcasing an AI-powered Agentic Rag pipeline solution to extract, understand, and communicate the profound wisdom of the Bhagavad Gita and Yoga Sutras.
 
